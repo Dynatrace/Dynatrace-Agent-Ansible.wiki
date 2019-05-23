@@ -1,1 +1,1 @@
-Welcome to the Dynatrace-Agent-Ansible wiki! Hello from HackerOne!
+Welcome to the Dynatrace-Agent-Ansible wiki!
